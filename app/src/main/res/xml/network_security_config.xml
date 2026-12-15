@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cleartext is allowed so a model server on your own network (Ollama,
+     LM Studio) can be reached over http. The app itself refuses http:// for
+     anything that is not a local or private address (Settings.checkBaseUrl). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

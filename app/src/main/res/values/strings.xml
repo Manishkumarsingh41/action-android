@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Action</string>
+    <string name="accessibility_description">Action is a voice and screen agent. When you ask it to do something, it takes screenshots, reads the app on screen (never password fields) and sends them with your request to the AI model you picked, then taps and types for you in Act mode. Dry run and Guide modes never tap. It asks before sending, deleting, paying or entering passwords. Stop it any time with the Stop button or by pressing volume down twice. Nothing is sent while it is idle.</string>
+</resources>

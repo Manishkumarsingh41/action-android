@@ -1,0 +1,69 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main, master]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write # attach the APK to a release when you push a v* tag
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      KEYSTORE_B64: ${{ secrets.ACTION_KEYSTORE_B64 }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # The same debug key for every run, so a new APK installs over the old
+      # one (Android refuses an update signed with a different key). For a key
+      # that never expires from the cache, add the ACTION_KEYSTORE_* secrets
+      # described in the README.
+      - name: Reuse the debug signing key
+        uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: action-debug-keystore-v1
+
+      - name: Release key from secrets (optional)
+        if: ${{ env.KEYSTORE_B64 != '' }}
+        run: |
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/action-release.jks"
+          echo "ACTION_KEYSTORE_FILE=$RUNNER_TEMP/action-release.jks" >> "$GITHUB_ENV"
+
+      - name: Test and build
+        env:
+          ACTION_KEYSTORE_PASSWORD: ${{ secrets.ACTION_KEYSTORE_PASSWORD }}
+          ACTION_KEY_ALIAS: ${{ secrets.ACTION_KEY_ALIAS }}
+          ACTION_KEY_PASSWORD: ${{ secrets.ACTION_KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon testDebugUnitTest assembleRelease
+          mkdir -p out
+          cp app/build/outputs/apk/release/app-release.apk "out/Action-${GITHUB_RUN_NUMBER}.apk"
+
+      - name: Upload the APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Action-apk
+          path: out/*.apk
+          if-no-files-found: error
+
+      - name: Attach to the release (v* tags)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: out/*.apk
