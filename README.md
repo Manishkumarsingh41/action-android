@@ -1,6 +1,8 @@
 
 # Action
 
+[Download the latest APK](https://github.com/Manishkumarsingh41/action-android/actions/runs/49709406029/artifacts/16959096594)
+
 <p>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
   <img src="https://img.shields.io/badge/Android-11%2B-3DDC84?logo=android&logoColor=white" alt="Android 11 or later">
