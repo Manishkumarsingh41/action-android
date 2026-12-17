@@ -7,12 +7,16 @@ android {
     namespace = "app.action"
     compileSdk = 35
 
+    val releaseVersion = System.getenv("GITHUB_REF_NAME")
+        ?.takeIf { System.getenv("GITHUB_REF_TYPE") == "tag" }
+        ?.removePrefix("v")
+
     defaultConfig {
         applicationId = "app.action.android"
         minSdk = 30 // AccessibilityService.takeScreenshot
         targetSdk = 35
         versionCode = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
-        versionName = "0.1.0"
+        versionName = releaseVersion ?: "0.1.0"
     }
 
     // A release key from the environment (GitHub secrets) when there is one;

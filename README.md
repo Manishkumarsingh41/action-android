@@ -1,7 +1,7 @@
 
 # Action
 
-[Download the latest APK](https://github.com/Manishkumarsingh41/action-android/actions/runs/49709406029/artifacts/16959096594)
+[Download the latest APK](https://github.com/Manishkumarsingh41/action-android/releases/latest/download/Action.apk) · [All releases](https://github.com/Manishkumarsingh41/action-android/releases)
 
 <p>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
@@ -29,12 +29,11 @@ Skydive details are as of December 2026.
 
 ## Build and install
 
-### Download an APK from GitHub Actions
+### Download an APK from GitHub Releases
 
-1. Push this project to a GitHub repository, including the `.github` directory.
-2. Open the repository's **Actions** tab and run the **Build APK** workflow. It also runs automatically on each push.
-3. When the workflow completes, download the **Action-apk** artifact. The ZIP file contains the APK.
-4. To attach an APK to a GitHub release, push a version tag such as `v0.1.0`.
+1. Download the latest APK from the link at the top of this page, or browse [all releases](https://github.com/Manishkumarsingh41/action-android/releases).
+2. To publish a new release, push a version tag such as `v0.1.0`. The **Build APK** workflow tests and builds the app, then attaches `Action.apk` to that GitHub release. The APK's version name matches the tag.
+3. For non-release builds, run the **Build APK** workflow from the repository's **Actions** tab and download the **Action-apk** artifact.
 
 ### Build with Android Studio
 
