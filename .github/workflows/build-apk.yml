@@ -55,7 +55,7 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon testDebugUnitTest assembleRelease
           mkdir -p out
-          cp app/build/outputs/apk/release/app-release.apk "out/Action-${GITHUB_RUN_NUMBER}.apk"
+          cp app/build/outputs/apk/release/app-release.apk out/Action.apk
 
       - name: Upload the APK
         uses: actions/upload-artifact@v4
