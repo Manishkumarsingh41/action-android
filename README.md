@@ -1,7 +1,7 @@
 
 # Action
 
-[Download the latest APK](https://github.com/Manishkumarsingh41/action-android/releases/latest/download/Action.apk) · [All releases](https://github.com/Manishkumarsingh41/action-android/releases)
+[Download the latest APK](https://drive.google.com/file/d/1tWx24Qb8UzZwPLL1Z0ebbGDKlI_XADzx/view?usp=drivesdk) · [All releases](https://github.com/Manishkumarsingh41/action-android/releases)
 
 <p>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
