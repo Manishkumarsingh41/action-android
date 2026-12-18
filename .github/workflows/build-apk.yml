@@ -56,6 +56,9 @@ jobs:
           ./gradlew --no-daemon testDebugUnitTest assembleRelease
           mkdir -p out
           cp app/build/outputs/apk/release/app-release.apk out/Action.apk
+          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
+            cp out/Action.apk "out/Action-${GITHUB_REF_NAME}.apk"
+          fi
 
       - name: Upload the APK
         uses: actions/upload-artifact@v4

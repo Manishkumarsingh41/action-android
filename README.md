@@ -32,7 +32,7 @@ Skydive details are as of December 2026.
 ### Download an APK from GitHub Releases
 
 1. Download the latest APK from the link at the top of this page, or browse [all releases](https://github.com/Manishkumarsingh41/action-android/releases).
-2. To publish a new release, push a version tag such as `v0.1.0`. The **Build APK** workflow tests and builds the app, then attaches `Action.apk` to that GitHub release. The APK's version name matches the tag.
+2. To publish a new release, push a version tag such as `v0.1.0`. The **Build APK** workflow tests and builds the app, then attaches both `Action.apk` and a versioned APK such as `Action-v0.1.0.apk` to that GitHub release. The APK's version name matches the tag.
 3. For non-release builds, run the **Build APK** workflow from the repository's **Actions** tab and download the **Action-apk** artifact.
 
 ### Build with Android Studio
