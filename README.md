@@ -1,38 +1,92 @@
+# Action — Open-source Android AI agent (OpenAI Skydive alternative)
 
-# Action
+Control your Android phone with voice or text. Action reads the screen, plans steps, and taps, swipes, or types for you. It works with OpenAI, Claude, Gemini, OpenRouter, or local Ollama/LM Studio/vLLM servers. MIT licensed and free.
 
-[Download the latest APK](https://drive.google.com/file/d/1tWx24Qb8UzZwPLL1Z0ebbGDKlI_XADzx/view?usp=drivesdk) · [All releases](https://github.com/Manishkumarsingh41/action-android/releases)
-
-<p>
-  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Android-11%2B-3DDC84?logo=android&logoColor=white" alt="Android 11 or later">
+  <a href="https://github.com/Manishkumarsingh41/action-android/releases/latest"><img src="https://img.shields.io/github/v/release/Manishkumarsingh41/action-android?display_name=tag" alt="Latest release"></a>
+  <a href="https://github.com/Manishkumarsingh41/action-android/releases"><img src="https://img.shields.io/github/downloads/Manishkumarsingh41/action-android/total" alt="Downloads"></a>
+  <a href=".github/workflows/build-apk.yml"><img src="https://img.shields.io/github/actions/workflow/status/Manishkumarsingh41/action-android/build-apk.yml?label=Build%20APK" alt="Build APK workflow"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="Pull requests welcome"></a>
 </p>
 
-**The open-source alternative to OpenAI Skydive, for Android. Talk, it taps.**
+<p align="center">
+  <a href="https://github.com/Manishkumarsingh41/action-android/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20latest%20APK-GitHub%20Releases-2ea44f?style=for-the-badge" alt="Download latest APK"></a>
+</p>
+<p align="center"><a href="docs/DEMO.md">Try Demo mode — no API key or network needed</a></p>
 
-OpenAI Skydive lets ChatGPT see and operate your Mac while you talk. It runs only on macOS, uses only OpenAI's models, and requires a ChatGPT Pro or Business Premium plan. Action brings the same experience to Android: say or type what you want, and Action reads the screen, plans the steps, and taps, swipes, and types in your apps for you.
+## Quick start (60 seconds)
 
-Action is MIT-licensed, works with any model provider or with a model on your own server, and costs nothing beyond your model usage.
+1. [Download the latest APK](https://github.com/Manishkumarsingh41/action-android/releases/latest).
+2. Install and open Action. Tap **Demo** (no API key needed), or choose a provider and add its API key.
+3. Enable Action's Accessibility service when Android prompts you.
+4. Say or type what you want done. Start with **Dry run** to review the plan before enabling **Act**.
+
+## 15-second demo
+
+![Action demo](docs/demo.gif)
+
+*Placeholder for a 15-second demo: open Chrome, search, tap result. Replace `docs/demo.gif` with a recorded demo.*
+
+## Why Action?
+
+- **Android, not macOS:** use an agent on your phone.
+- **Any model provider:** use hosted providers or a compatible local server.
+- **Free and MIT licensed:** no subscription or license fee.
+- **Local-network option:** connect to Ollama, LM Studio, or vLLM on your LAN.
+
+## Why is this safe?
+
+- **MIT license:** inspect, modify, and build the app yourself.
+- **No telemetry:** Action does not report usage; its activity log stays on-device.
+- **API keys protected:** keys are encrypted with a key stored in Android Keystore.
+- **Sensitive actions ask first:** confirmations are enabled by default and can be turned off in settings.
+- **Password field contents are not read:** only field labels and metadata are used.
+- **Dangerous shell commands are blocked:** typed command text is checked before it can run.
+- **Local-model mode keeps requests on your LAN:** choose your own server; this is not the default hosted-provider mode.
+
+## Also known as / Search terms
+
+OpenAI Skydive alternative for Android, Android computer-use agent, Android LLM automation, open-source phone agent.
 
 ## Action compared with OpenAI Skydive
 
-| | Action | OpenAI Skydive |
-|---|---|---|
-| Open source | Yes, MIT | No |
-| Platform | Android 11 or later | macOS (ChatGPT desktop app) |
-| Models | Any: OpenRouter, OpenAI, Anthropic, Google Gemini, or a local server | OpenAI only |
-| Price | Free; you pay only for model usage (nothing with a local model) | ChatGPT Pro (from $100 a month) or Business Premium |
-| Availability | Anywhere | Pro: outside the EEA, UK and Switzerland at launch; Business Premium: worldwide |
-| Runs fully on your own network | Yes, with Ollama, LM Studio, or vLLM | No |
+| | Action | OpenAI Skydive | Joyride | Freefall |
+|---|---|---|---|---|
+| Platform | Android 11+ | macOS | — | macOS |
+| Open source | Yes | No | — | Yes |
+| License | MIT | — | — | — |
+| Model providers | OpenRouter, OpenAI, Anthropic, Gemini, OpenAI-compatible servers | OpenAI | — | — |
+| Local model support | Yes | — | — | — |
+| Modes | Dry run, Act, Guide | — | — | — |
+| Safety confirmations | Yes, configurable | — | — | — |
+| Price | Free; model usage may cost extra | — | — | — |
 
-Skydive details are as of December 2026.
+Unknown third-party details are shown as “—”; verify before publishing or relying on this comparison. See [Joyride](https://github.com/fundotinc/joyride) and [Freefall](https://github.com/colonelpanic8/freefall).
+
+### What Action can do that Skydive can't
+
+- Control Android apps on an Android phone.
+- Connect to providers beyond OpenAI, including local OpenAI-compatible models.
+- Offer Dry run, Act, and Guide modes.
+- Be used without a subscription or app license fee (provider usage may still cost money).
+
+### What Skydive can do that Action can't
+
+- Control a macOS desktop with OS-level desktop integration. Action is an Android accessibility agent, not a Mac desktop controller.
+
+## Alternatives
+
+- [Joyride](https://github.com/fundotinc/joyride) — another project in the AI agent / computer-use space; compare its current capabilities and platform directly.
+- [Freefall](https://github.com/colonelpanic8/freefall) — open-source computer-use agent for macOS and a design inspiration for Action.
 
 ## Build and install
 
 ### Download an APK from GitHub Releases
 
-1. Download the latest APK from the link at the top of this page, or browse [all releases](https://github.com/Manishkumarsingh41/action-android/releases).
-2. To publish a new release, push a version tag such as `v0.1.0`. The **Build APK** workflow tests and builds the app, then attaches both `Action.apk` and a versioned APK such as `Action-v0.1.0.apk` to that GitHub release. The APK's version name matches the tag.
+1. Download the [latest APK](https://github.com/Manishkumarsingh41/action-android/releases/latest), or browse [all releases](https://github.com/Manishkumarsingh41/action-android/releases).
+2. Push a version tag such as `v0.1.0` to trigger the **Build APK** workflow. It runs tests and builds the app, then attaches `Action.apk` and `Action-v0.1.0.apk` to the GitHub release. See [release notes for maintainers](docs/RELEASING.md).
 3. For non-release builds, run the **Build APK** workflow from the repository's **Actions** tab and download the **Action-apk** artifact.
 
 ### Build with Android Studio
@@ -67,11 +121,13 @@ The on-screen control lets you speak or type a request. The accessibility button
 - **Encrypted API keys:** Keys are stored using Android Keystore and sent only to their selected provider.
 - **No telemetry:** The activity log remains on the device.
 
+See [Privacy](PRIVACY.md), [Safety details](docs/SAFETY.md), and [Security reporting and APK checks](SECURITY.md).
+
 ## What data is sent
 
 While processing a request, Action sends the selected model provider screenshots of the screen, visible app text and labels, and your request. Password field contents are excluded. Voice input is transcribed by Android's speech recognizer. Enable **Voice stays on this phone** to use on-device recognition where available.
 
-Action does not send data while idle. When connected to a local model server, such as Ollama, LM Studio, or vLLM, requests remain on your local network. Plain HTTP connections are limited to local addresses.
+Action does not send data while idle. When connected to a local model server, such as Ollama, LM Studio, or vLLM, requests remain on your local network. Plain HTTP connections are limited to local addresses. See [PRIVACY.md](PRIVACY.md) for the full data flow.
 
 ## How it works
 
@@ -82,13 +138,48 @@ Example commands include:
 ```
 tap X Y [x2]      long X Y        swipe X1 Y1 X2 Y2 [MS]     drag X1 Y1 X2 Y2
 scroll X Y DX DY  type "text"     press back|home|recents|notifications|quicksettings|enter|delete
-open "App"        wait MS         inspect X Y W H            say "..."   note "..."   done "..."
+open "App"        wait MS         inspect X Y W H             say "..."   note "..."   done "..."
 press #N   long #N   type #N "text"   focus #N   scroll #N down|up
 point X Y "label"   box X Y W H "label"   circle X Y R   arrow X1 Y1 X2 Y2
 step K X Y   label X Y "text"   answer "..."   clear
 ```
 
 Common requests such as “scroll down,” “go back,” “open Chrome,” and “type hello” can be handled without a model request. Gemini models can return coordinates on a 0–1000 grid; Action converts them to screen coordinates.
+
+## Project screenshots
+
+These are capture slots; replace each image with a real, current app screenshot before publishing.
+
+| Setup | Dry run | Act mode | Guide mode |
+|---|---|---|---|
+| ![Setup screen placeholder](docs/screenshots/setup.png) | ![Dry run placeholder](docs/screenshots/dry_run.png) | ![Act mode placeholder](docs/screenshots/act_mode.png) | ![Guide mode placeholder](docs/screenshots/guide_mode.png) |
+
+## Architecture and tests
+
+- [Architecture and source map](docs/ARCHITECTURE.md)
+- [Testing guide](docs/TESTING.md)
+
+Run the unit tests with `./gradlew testDebugUnitTest`.
+
+## Community
+
+- GitHub Discussions: [start or join a discussion](https://github.com/Manishkumarsingh41/action-android/discussions)
+- Discord: *community link coming soon*
+- Telegram: *community link coming soon*
+- Matrix: *community link coming soon*
+
+Contributions and issue reports are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), the [roadmap](ROADMAP.md), and [good first issue guidance](.github/ISSUE_TEMPLATE/good_first_issue.md).
+
+## More project information
+
+- [Changelog](CHANGELOG.md)
+- [Launch checklist and draft posts](docs/LAUNCH.md)
+- Suggested GitHub topics: `skydive`, `openai-skydive`, `android-automation`, `ai-agent`, `accessibility-service`, `llm-agent`, `android-ai`, `openai-alternative`, `ollama`, `local-llm`, `mobile-agent`, `computer-use`. See [TOPICS.md](docs/TOPICS.md) and [repository SEO settings](docs/SEO.md).
+- [Demo mode](docs/DEMO.md)
+- [Privacy policy](PRIVACY.md) and [security policy](SECURITY.md)
+- [Release process](docs/RELEASING.md)
+- [Fastlane / app-store metadata](fastlane/metadata/android/en-US/full_description.txt)
+- [All documentation and templates](docs/INDEX.md)
 
 ## Signing and updates
 
@@ -120,12 +211,6 @@ app/src/main/java/app/action/
 app/src/test/       Unit tests
 ```
 
-Run the unit tests with:
-
-```bash
-./gradlew testDebugUnitTest
-```
-
 ## Limitations
 
 - Android 11 or later is required for the accessibility screenshot API.
@@ -135,9 +220,7 @@ Run the unit tests with:
 
 ## Credits
 
-Action is built on [Freefall](https://github.com/walidboulanouar/freefall), the open-source Skydive alternative for macOS. It reuses Freefall's command grammar, planner design, and safety checks.
-
-Action is an independent project and is not affiliated with or endorsed by OpenAI. Skydive and ChatGPT are trademarks of OpenAI.
+Action is an independent Android project. It is not affiliated with or endorsed by OpenAI. Skydive and ChatGPT are trademarks of OpenAI.
 
 ## License
 

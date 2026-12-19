@@ -1,0 +1,9 @@
+Action is an open-source Android AI agent and an alternative for people looking for OpenAI Skydive-style phone interaction.
+
+Speak or type a request. Action reads the screen and can plan taps, swipes, and text entry. Start with Dry run to review the plan, use Guide for on-screen guidance, or enable Act when you want Action to operate apps.
+
+Choose OpenRouter, OpenAI, Anthropic, Gemini, or an OpenAI-compatible server such as Ollama, LM Studio, or vLLM. Demo mode is a scripted, on-device walkthrough that needs no API key or network connection.
+
+Action uses Android Accessibility Service permissions to read screen content and perform actions. Screen content and requests are sent to the selected model provider when you run a task; local model requests can be routed to a server on your LAN. Password field contents are not read from the screen. Review the project privacy and safety documentation before use.
+
+Requires Android 11 or later. Free and MIT licensed. Model provider usage may incur separate costs.
