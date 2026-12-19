@@ -1,4 +1,4 @@
-# Action — Open-source Android AI agent (OpenAI Skydive alternative)
+# Action Open-source Android AI agent (OpenAI Skydive alternative)
 
 Control your Android phone with voice or text. Action reads the screen, plans steps, and taps, swipes, or types for you. It works with OpenAI, Claude, Gemini, OpenRouter, or local Ollama/LM Studio/vLLM servers. MIT licensed and free.
 
