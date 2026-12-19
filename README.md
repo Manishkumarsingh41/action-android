@@ -18,7 +18,7 @@ Control your Android phone with voice or text. Action reads the screen, plans st
 
 ## Quick start (60 seconds)
 
-1. [Download the latest APK](https://github.com/Manishkumarsingh41/action-android/releases/latest).
+1. [Download the latest APK](https://drive.google.com/file/d/1tWx24Qb8UzZwPLL1Z0ebbGDKlI_XADzx/view?usp=drivesdk).
 2. Install and open Action. Tap **Demo** (no API key needed), or choose a provider and add its API key.
 3. Enable Action's Accessibility service when Android prompts you.
 4. Say or type what you want done. Start with **Dry run** to review the plan before enabling **Act**.
