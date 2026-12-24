@@ -280,52 +280,42 @@ This project is distributed under the MIT License. See [LICENSE](LICENSE).
 
 ## Screenshots
 
-> Placeholder: The actual screenshot image files are not uploaded yet. Each screenshot will be added at the path shown below.
+### 01-turn-on-action.jpg
 
-### 01-turn-on-action.png
+![01-turn-on-action.jpg](screenshots/01-turn-on-action.jpg)
 
-![01-turn-on-action.png](screenshots/01-turn-on-action.png)
 
-_Placeholder — screenshot will be added here: `screenshots/01-turn-on-action.png`._
+### 02-pick-a-model.jpg
 
-### 02-pick-a-model.png
+![02-pick-a-model.jpg](screenshots/02-pick-a-model.jpg)
 
-![02-pick-a-model.png](screenshots/02-pick-a-model.png)
 
-_Placeholder — screenshot will be added here: `screenshots/02-pick-a-model.png`._
+### 03-model-list.jpg
 
-### 03-model-list.png
+![03-model-list.jpg](screenshots/03-model-list.jpg)
 
-![03-model-list.png](screenshots/03-model-list.png)
 
-_Placeholder — screenshot will be added here: `screenshots/03-model-list.png`._
+### 04-what-leaves-your-phone.jpg
 
-### 04-what-leaves-your-phone.png
+![04-what-leaves-your-phone.jpg](screenshots/04-what-leaves-your-phone.jpg)
 
-![04-what-leaves-your-phone.png](screenshots/04-what-leaves-your-phone.png)
 
-_Placeholder — screenshot will be added here: `screenshots/04-what-leaves-your-phone.png`._
+### 05-mode-and-safety.jpg
 
-### 05-mode-and-safety.png
+![05-mode-and-safety.jpg](screenshots/05-mode-and-safety.jpg)
 
-![05-mode-and-safety.png](screenshots/05-mode-and-safety.png)
 
-_Placeholder — screenshot will be added here: `screenshots/05-mode-and-safety.png`._
+### 06-voice-and-controls.jpg
 
-### 06-voice-and-controls.png
+![06-voice-and-controls.jpg](screenshots/06-voice-and-controls.jpg)
 
-![06-voice-and-controls.png](screenshots/06-voice-and-controls.png)
 
-_Placeholder — screenshot will be added here: `screenshots/06-voice-and-controls.png`._
+### 07-try-it-and-log.jpg
 
-### 07-try-it-and-log.png
+![07-try-it-and-log.jpg](screenshots/07-try-it-and-log.jpg)
 
-![07-try-it-and-log.png](screenshots/07-try-it-and-log.png)
 
-_Placeholder — screenshot will be added here: `screenshots/07-try-it-and-log.png`._
+### 08-floating-pill.jpg
 
-### 08-floating-pill.png
+![08-floating-pill.jpg](screenshots/08-floating-pill.jpg)
 
-![08-floating-pill.png](screenshots/08-floating-pill.png)
-
-_Placeholder — screenshot will be added here: `screenshots/08-floating-pill.png`._
