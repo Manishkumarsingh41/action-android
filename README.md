@@ -62,6 +62,58 @@ OpenAI Skydive alternative for Android, Android computer-use agent, Android LLM 
 | Modes | Dry run, Act, Guide | — | — | — |
 | Safety confirmations | Yes, configurable | — | — | — |
 | Price | Free; model usage may cost extra | — | — | — |
+## Step-by-step setup
+
+**Action — Talk to it, and it taps.** Action is a voice and screen agent for Android. It works with any model.
+
+### Step 1: Turn on the Action accessibility service
+
+1. Open **Settings > Accessibility > Downloaded apps > Action**.
+2. Turn on the **Action accessibility service** so Action can read the screen and tap for you.
+3. If Android blocks it, open **Settings > Apps > Action**, tap the three-dot menu, choose **Allow restricted settings**, then turn the service on again.
+4. Allow the **microphone** permission so you can talk to Action.
+
+### Step 2: Pick a model
+
+1. Choose a provider: **OpenRouter**, **OpenAI**, **Anthropic**, **Gemini**, **Local / custom**, or **Demo**.
+2. Enter a model ID. Example: `gemini-3.1-flash-lite`.
+3. Paste your API key for that provider. Demo mode needs no API key.
+4. Your keys are encrypted with Android Keystore and are only sent to the provider you chose.
+
+### Step 3: What leaves your phone
+
+- When you run a task, screenshots, screen text, and your request are sent to the model you chose.
+- Password fields are never sent.
+- Voice recognition runs on your device.
+- Nothing is sent while Action is idle.
+- There is no telemetry.
+
+### Step 4: Mode and safety
+
+- **Dry run:** Action shows the plan but does not tap.
+- **Act:** Action taps, swipes, and types for you.
+- **Guide:** Action tells you what to do, step by step.
+- Action asks before sending, deleting, paying, or using passwords.
+- To stop at any time, tap the floating pill, or press **Volume Down** twice.
+- A task runs for a maximum of **15 turns**.
+
+### Step 5: Voice and controls
+
+- Speech recognition runs on your device.
+- Action can run your request when you stop talking.
+- Turn on **Speak replies** if you want Action to read its answers out loud.
+- Use the floating pill to start or stop Action from any app.
+- Pick your language, for example `en-IN` or `hi-IN`.
+- The accessibility button opens Talk, and it also stops Action while a task is running.
+
+### Try it
+
+Say or type: **"Open Chrome and search for the weather today."**
+
+You can clear the log at any time from the app.
+
+Action is an Android port of Freefall. It is open source under the MIT license.
+
 
 Unknown third-party details are shown as “—”; verify before publishing or relying on this comparison. See [Joyride](https://github.com/fundotinc/joyride) and [Freefall](https://github.com/colonelpanic8/freefall).
 
